@@ -24,6 +24,13 @@ flowchart LR
 | **Camada 2 — Física e Topografia Real** | Construção de grade real $9 \times 9$ (\~1 km × 1 km), cálculo de declividade/escoamento e propagação hídrica conservativa | **Open-Meteo Elevation (Copernicus DEM)**, Diferenças Finitas ($-\nabla f$, $\nabla^2 f$) e Matriz Esparsa `scipy.sparse.csr_matrix` |
 | **Camada 3 — IA Híbrida e Alerta** | Estimativa probabilística calibrada por célula, fusão com severidade oficial do INMET e geração de recomendações | **MLP 2 camadas em `NumPy` puro** (*backpropagation* analítico + $L_2$), *Brier Score* e limiar adaptativo $\theta$ |
 
+## Interface Web em Tempo Real
+
+<p align="center">
+  <img src="docs/assets/preview_web.png" alt="Interface Web — Alerta de Alagamento em Tempo Real (UFPB)" width="900" />
+</p>
+
+
 ## Fundamentação Matemática e Científica
 
 O núcleo do sistema foi construído *do zero* em `NumPy` e `SciPy` (sem caixas-pretas no motor principal) para conectar diretamente a teoria de sala de aula ao problema real:
