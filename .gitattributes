@@ -1,3 +1,4 @@
+*.py linguist-detectable=true
 web/** linguist-detectable=false
 *.html linguist-detectable=false
-docs/** linguist-documentation
+Dockerfile linguist-detectable=false
