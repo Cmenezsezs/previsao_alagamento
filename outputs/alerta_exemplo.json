@@ -1,0 +1,103 @@
+{
+  "bairro": "Microbacia Exemplo (João Pessoa - PB)",
+  "status_geral": "ALERTA_VERMELHO",
+  "probabilidade_maxima": 1.0,
+  "celulas_em_alerta": 22,
+  "celulas_em_atencao": 3,
+  "top_10_pontos_criticos": [
+    {
+      "celula": [
+        8,
+        12
+      ],
+      "probabilidade": 1.0,
+      "nivel": "ALERTA_ALAGAMENTO"
+    },
+    {
+      "celula": [
+        9,
+        12
+      ],
+      "probabilidade": 1.0,
+      "nivel": "ALERTA_ALAGAMENTO"
+    },
+    {
+      "celula": [
+        10,
+        11
+      ],
+      "probabilidade": 1.0,
+      "nivel": "ALERTA_ALAGAMENTO"
+    },
+    {
+      "celula": [
+        10,
+        12
+      ],
+      "probabilidade": 1.0,
+      "nivel": "ALERTA_ALAGAMENTO"
+    },
+    {
+      "celula": [
+        11,
+        11
+      ],
+      "probabilidade": 1.0,
+      "nivel": "ALERTA_ALAGAMENTO"
+    },
+    {
+      "celula": [
+        11,
+        12
+      ],
+      "probabilidade": 1.0,
+      "nivel": "ALERTA_ALAGAMENTO"
+    },
+    {
+      "celula": [
+        12,
+        11
+      ],
+      "probabilidade": 0.9999,
+      "nivel": "ALERTA_ALAGAMENTO"
+    },
+    {
+      "celula": [
+        12,
+        12
+      ],
+      "probabilidade": 0.9998,
+      "nivel": "ALERTA_ALAGAMENTO"
+    },
+    {
+      "celula": [
+        11,
+        13
+      ],
+      "probabilidade": 0.9994,
+      "nivel": "ALERTA_ALAGAMENTO"
+    },
+    {
+      "celula": [
+        12,
+        13
+      ],
+      "probabilidade": 0.9987,
+      "nivel": "ALERTA_ALAGAMENTO"
+    }
+  ],
+  "chuva_acumulada_6h_trapezios_mm": 140.5,
+  "chuva_acumulada_6h_simpson_mm": 140.33,
+  "indice_saturacao_solo": 1.0,
+  "metricas_validacao_ia": {
+    "brier_score": 0.0203,
+    "acuracia": 0.9776,
+    "precisao": 0.8718,
+    "revocacao": 0.3736,
+    "f1_score": 0.5231,
+    "tp": 34,
+    "fp": 5,
+    "fn": 57,
+    "tn": 2669
+  }
+}
