@@ -1,1 +1,2 @@
-Dockerfile* linguist-vendored
+**/[Dd]ockerfile* linguist-vendored=true
+*.py linguist-detectable=true
