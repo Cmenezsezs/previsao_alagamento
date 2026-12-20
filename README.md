@@ -27,7 +27,7 @@ flowchart LR
 ## Interface Web em Tempo Real
 
 <p align="center">
-  <img src="docs/assets/preview_web.png" alt="Interface Web — Alerta de Alagamento em Tempo Real (UFPB)" width="900" />
+  <img src="docs/assets/web.png" alt="Interface Web — Alerta de Alagamento em Tempo Real (UFPB)" width="900" />
 </p>
 
 
