@@ -148,9 +148,6 @@ Para executar a demonstração científica offline (gera relatório JSON e paine
 PYTHONPATH=src python3 scripts/executar_pipeline_demo.py
 ```
 
-## Contribuição e Organização Pedagógica (UFPB)
-
-Consulte [CONTRIBUTING.md](https://www.google.com/search?q=CONTRIBUTING.md) e [docs/especificacao_projeto_ufpb.md](https://www.google.com/search?q=docs%2Fespecificacao_projeto_ufpb.md) para o fluxo de *Issues*, *branches* por curso (`mat/`, `est/`, `comp/`) e política de revisão cruzada de *Pull Requests* entre **Matemática**, **Estatística** e **Ciência da Computação**.
 
 ## Aviso Operacional e Licença
 
