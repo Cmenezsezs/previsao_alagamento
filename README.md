@@ -6,7 +6,7 @@
 
 Sistema pronto para qualquer pessoa usar em **tempo real** no **celular, notebook ou navegador**, exigindo apenas que o usuário **ative o GPS** ou **digite sua rua, bairro ou cidade**.
 
-Todos os parâmetros técnicos — **saturação prévia do solo**, **capacidade de drenagem**, **relevo real do entorno** e **limiar de alerta ($\theta$)** — são obtidos ou calculados automaticamente a partir de fontes abertas em tempo real.
+Todos os parâmetros técnicos, **saturação prévia do solo**, **capacidade de drenagem**, **relevo real do entorno** e **limiar de alerta ($\theta$)**, são obtidos ou calculados automaticamente a partir de fontes abertas em tempo real.
 
 ## Dados Reais Integrados Automaticamente (Gratuitos e sem API Key)
 
