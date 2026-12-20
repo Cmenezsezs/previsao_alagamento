@@ -1,0 +1,15 @@
+# Núcleo matemático, IA e servidor padrão (roda offline e em qualquer máquina)
+numpy>=1.26.0
+scipy>=1.11.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+pytest>=8.0.0
+
+# API REST profissional (FastAPI + Swagger)
+fastapi>=0.111.0
+uvicorn>=0.29.0
+
+# Opcionais para ingestão direta de arquivos NetCDF do satélite GOES-19 (AWS S3)
+# s3fs>=2024.2.0
+# xarray>=2024.1.0
+# netCDF4>=1.6.5

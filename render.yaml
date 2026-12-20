@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: alerta-alagamento-ufpb
+    runtime: python
+    buildCommand: pip install -r requirements.txt fastapi uvicorn
+    startCommand: PYTHONPATH=src uvicorn api.app_fastapi:app --host 0.0.0.0 --port $PORT
