@@ -1,4 +1,8 @@
-# Alerta de Alagamento em Tempo Real — UFPB (Versão Final Cidadã + Laboratório)
+# Alerta de Alagamento em Tempo Real — UFPB (Projeto de Integração das turmas de Cálculo, álgebra Linear e programação Python)
+
+## Coordenação e Liderança Técnica
+
+- **Orientador do Projeto e Responsável Chefe Técnico:** [@Cmenezsezs](https://github.com/Cmenezsezs) — Universidade Federal da Paraíba (UFPB)
 
 Sistema pronto para qualquer pessoa usar em **tempo real** no **celular, notebook ou navegador**, exigindo apenas que o usuário **ative o GPS** ou **digite sua rua, bairro ou cidade**.
 
