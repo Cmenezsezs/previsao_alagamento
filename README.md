@@ -2,7 +2,7 @@
 
 **Sistema híbrido de detecção antecipada de alagamentos urbanos em tempo real**, desenvolvido como projeto interdisciplinar integrando **Cálculo Diferencial e Integral**, **Álgebra Linear**, **Estatística** e **Programação em Python** na **Universidade Federal da Paraíba (UFPB)**.
 
-Projetado para operar em **qualquer máquina, celular ou navegador**, exigindo do usuário final apenas a **ativação do GPS** ou a digitação de uma **rua, bairro ou cidade** (em qualquer região do Brasil). Todos os parâmetros físicos e estatísticos — saturação prévia do solo, capacidade estimada de drenagem urbana, relevo real do entorno e limiar de alerta ($\theta$) — são obtidos ou inferidos automaticamente a partir de dados abertos em tempo real.
+Projetado para operar em **qualquer máquina, celular ou navegador**, exigindo do usuário final apenas a **ativação do GPS** ou a digitação de uma **rua, bairro ou cidade** (em qualquer região do Brasil). Todos os parâmetros físicos e estatísticos, saturação prévia do solo, capacidade estimada de drenagem urbana, relevo real do entorno e limiar de alerta ($\theta$), são obtidos ou inferidos automaticamente a partir de dados abertos em tempo real.
 
 ## Coordenação e Liderança Técnica
 
